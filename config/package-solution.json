@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "btx-hub-client-side-solution",
+    "id": "754488b8-090d-4c61-8d6b-e5cf293aca52",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "BTXHub description"
+      },
+      "longDescription": {
+        "default": "BTXHub description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "btx-hub Feature",
+        "description": "The feature that activates elements of the btx-hub solution.",
+        "id": "66191c8b-ec08-43a5-b307-31e39adfe2e9",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/btx-hub.sppkg"
+  }
+}
