@@ -32,86 +32,44 @@ const BtxHub: React.FC<IBtxPortalProps> = ({ pageTitle, pageSubTitle, pageBanner
   const [qlError, setQlError] = React.useState<string | null>(null);
 
 
-
-  // LEFT SIDE: HELP AND INFORMATIONAL RESOURCES
-
-  // const resources: Resource[] = [
-  //   {
-  //     title: "Report an IT Issue",
-  //     icon: "Headset",
-  //     bg: "#FCE7EF",
-  //     iconColor: "#D94687"
-  //   },
-  //   {
-  //     title: "Corporate Directory",
-  //     icon: "People",
-  //     bg: "#DBEAFE",
-  //     iconColor: "#2563EB"
-  //   },
-  //   {
-  //     title: "Employee Docs Tab",
-  //     icon: "TextDocument",
-  //     bg: "#E0F2FE",
-  //     iconColor: "#0284C7"
-  //   },
-  //   {
-  //     title: "Station 411",
-  //     icon: "Phone",
-  //     bg: "#FCE7EF",
-  //     iconColor: "#D94687"
-  //   },
-  //   {
-  //     title: "BTXShip Release Notes",
-  //     icon: "DocumentSet",
-  //     bg: "#FEE2E2",
-  //     iconColor: "#DC2626"
-  //   },
-  //   {
-  //     title: "MyBTX Release Notes",
-  //     icon: "Camera",
-  //     bg: "#E0F2FE",
-  //     iconColor: "#0284C7"
-  //   }
-  // ];
-
   // RIGHT SIDE: MISSION CRITICAL SYSTEMS
   const missionCritical: MissionCriticalSection[] = [
     {
       sectionTitle: "Core Logistics Operations",
       links: [
-        // { label: "BTXShip", icon: "DeliveryTruck" },
-        // { label: "Corporate Programs", icon: "Shop" }
+        { label: "BTXShip", icon: "DeliveryTruck" },
+        { label: "Corporate Programs", icon: "Shop" }
       ]
     },
     {
       sectionTitle: "",
       links: [
-        // { label: "HubSpot - CRM", icon: "CRMReport" },
-        // { label: "LMS365 - Training", icon: "ReadingMode" },
-        // { label: "MyBTX", icon: "Contact" },
-        // { label: "PowerBI Dashboards", icon: "BarChart4" },
-        // { label: "Sales Commission Program", icon: "Money" }
+        { label: "HubSpot - CRM", icon: "CRMReport" },
+        { label: "LMS365 - Training", icon: "ReadingMode" },
+        { label: "MyBTX", icon: "Contact" },
+        { label: "PowerBI Dashboards", icon: "BarChart4" },
+        { label: "Sales Commission Program", icon: "Money" }
       ]
     }
   ];
 
   // RIGHT SIDE: OPERATIONAL ALERTS
   const alerts: Alert[] = [
-    // {
-    //   title: "Mandatory Password Reset",
-    //   description:
-    //     "All users must reset WMS credentials by end of day. Link in email."
-    // },
-    // {
-    //   title: "Q3 Ethics Training Overdue",
-    //   description:
-    //     "Review your status in LMS365. Deadline for completion is 48 hours."
-    // },
-    // {
-    //   title: "TMS Scheduled Outage",
-    //   description:
-    //     "TMS will be down from 1:00 AM - 4:00 AM EST, Nov 27th."
-    // }
+    {
+      title: "Mandatory Password Reset",
+      description:
+        "All users must reset WMS credentials by end of day. Link in email."
+    },
+    {
+      title: "Q3 Ethics Training Overdue",
+      description:
+        "Review your status in LMS365. Deadline for completion is 48 hours."
+    },
+    {
+      title: "TMS Scheduled Outage",
+      description:
+        "TMS will be down from 1:00 AM - 4:00 AM EST, Nov 27th."
+    }
   ];
 
   // Home Page Banner Image 
@@ -268,46 +226,6 @@ const BtxHub: React.FC<IBtxPortalProps> = ({ pageTitle, pageSubTitle, pageBanner
                 </span>
               </div>
             </div>
-
-            {/* <div className={styles.resourcesGrid}>
-              {resources.map((r, idx) => {
-                const imageUrl = r.image
-                  ? resolveImageUrl(r.image)
-                  : "";
-
-                const redirectUrl = r.redirectUrl ? r.redirectUrl : "";
-
-                return (
-                  <a
-                    key={idx}
-                    href={redirectUrl || undefined}
-                    target={redirectUrl ? "_blank" : undefined}
-                    rel="noopener noreferrer"
-                    className={styles.resourceTile}
-                    onClick={(e) => {
-                      if (!redirectUrl) {
-                        e.preventDefault();
-                      }
-                    }}
-                  >
-                    <div
-                      className={styles.resourceIconCircle}
-                      style={{
-                        backgroundColor: r.bg || "#F0F0F0",
-                        backgroundImage: `url(${imageUrl})`,
-                        backgroundRepeat: "no-repeat",
-                        backgroundPosition: "center",
-                        backgroundSize: "24px 24px"
-                      }}
-                    />
-                    <div className={styles.resourceTitle}>
-                      {r.title ? r.title : "Untitled"}
-                    </div>
-                  </a>
-                );
-              })}
-            </div> */}
-
             <>
 
               {/* Loading */}
@@ -399,9 +317,9 @@ const BtxHub: React.FC<IBtxPortalProps> = ({ pageTitle, pageSubTitle, pageBanner
                           <Icon iconName={l.icon} />
                         </span>
                         <span className={styles.sideLinkText}>{l.label}</span>
-                        <span className={styles.sideLinkArrow}>
+                        {/* <span className={styles.sideLinkArrow}>
                           <Icon iconName="ChevronRight" />
-                        </span>
+                        </span> */}
                       </button>
                     ))}
                   </div>
